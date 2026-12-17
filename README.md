@@ -14,7 +14,7 @@ I kept writing these same checks in every business app I built in the UAE, so I 
 ## Install
 
 ```sh
-npm install github:AI-DaDa/uae-kit
+npm install github:devxA7med/uae-kit
 ```
 
 Requires Node 18 or newer. ESM only.
